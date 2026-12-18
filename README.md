@@ -18,12 +18,6 @@ Clean YouTube experience Android app - no ads, background play, offline download
 - WordPress websites
 - Automation
 
-## Websites
-
-- [rashedzaman.bd](https://rashedzaman.bd)
-- [backlinkindexingtools.com](https://backlinkindexingtools.com)
-- [systemgeekz.com](https://systemgeekz.com)
-
 ## Contact
 
 - WhatsApp: https://wa.link/7xy5ms
@@ -34,5 +28,3 @@ Clean YouTube experience Android app - no ads, background play, offline download
 
 - Projects page: https://irashedzaman.github.io/
 - [CleanTube](https://github.com/irashedzaman/cleantube)
-
-
