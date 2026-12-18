@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I am Rashed Zaman
 
-<!--
-**irashedzaman/irashedzaman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Executive from Dhaka, Bangladesh. I build Android apps, SEO tools and websites.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### CleanTube
+
+Clean YouTube experience Android app - no ads, background play, offline download.
+
+- Download page: https://irashedzaman.github.io/cleantube/
+- Repository: https://github.com/irashedzaman/cleantube
+
+## What I build
+
+- Android apps
+- SEO and backlink tools
+- WordPress websites
+- Automation
+
+## Websites
+
+- [rashedzaman.bd](https://rashedzaman.bd)
+- [backlinkindexingtools.com](https://backlinkindexingtools.com)
+- [systemgeekz.com](https://systemgeekz.com)
+
+## Contact
+
+- WhatsApp: https://wa.link/7xy5ms
+- Email: srzamanbd@gmail.com
+- Website: https://rashedzaman.bd
