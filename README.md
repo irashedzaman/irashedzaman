@@ -21,7 +21,7 @@ Clean YouTube experience Android app - no ads, background play, offline download
 ## Contact
 
 - WhatsApp: https://wa.link/7xy5ms
-- Email: srzamanbd@gmail.com
+- Email: hellorashedzaman@gmail.com
 - Website: https://rashedzaman.bd
 
 ## Projects
