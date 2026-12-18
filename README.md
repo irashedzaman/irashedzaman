@@ -1,6 +1,6 @@
 # Hi, I am Rashed Zaman
 
-IT Executive from Dhaka, Bangladesh. I build Android apps, SEO tools and websites.
+Developer, marketer, open source enthusiast and a dad from Dhaka, Bangladesh. I build Android apps, SEO tools and websites.
 
 ## Featured project
 
