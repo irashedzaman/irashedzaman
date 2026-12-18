@@ -29,3 +29,10 @@ Clean YouTube experience Android app - no ads, background play, offline download
 - WhatsApp: https://wa.link/7xy5ms
 - Email: srzamanbd@gmail.com
 - Website: https://rashedzaman.bd
+
+## Projects
+
+- Projects page: https://irashedzaman.github.io/
+- [CleanTube](https://github.com/irashedzaman/cleantube)
+
+
